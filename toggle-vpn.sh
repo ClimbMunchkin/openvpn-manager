@@ -225,8 +225,8 @@ else
             section "📊 СТАТИСТИКА СЕССИИ"
             
             # Легенда для понимания уровней
-            printf "  ${DIM}Сеть — реальный трафик вашего интерфейса (Wi-Fi/Ethernet).${RESET}\n"
-            printf "  ${DIM}Туннель — полезные данные, прошедшие шифрование.${RESET}\n\n"
+            # printf "  ${DIM}Сеть — реальный трафик вашего интерфейса (Wi-Fi/Ethernet).${RESET}\n"
+            # printf "  ${DIM}Туннель — полезные данные, прошедшие шифрование.${RESET}\n\n"
 
             openvpn3 session-stats --path "$NEW_SESSION_PATH" | while IFS= read -r line; do
                 if [[ "$line" =~ ^([[:space:]]+[A-Z_]+\.+)(.*)$ ]]; then
